@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Result</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>Performance Result</h2>
+
+<p>Student Name : {{data.student_name}}</p>
+
+<p>Subject 1 : {{data.subject1}}</p>
+
+<p>Subject 2 : {{data.subject2}}</p>
+
+<p>Subject 3 : {{data.subject3}}</p>
+
+<p>Subject 4 : {{data.subject4}}</p>
+
+<p>Subject 5 : {{data.subject5}}</p>
+
+<p>Subject 6 : {{data.subject6}}</p>
+
+<p>Average : {{data.average}}</p>
+
+<p>Grade : {{data.grade}}</p>
+
+<a href="/dashboard">Analyze Again</a>
+
+</div>
+
+</body>
+</html>

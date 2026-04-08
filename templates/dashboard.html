@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Performance</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>Student Performance Analyzer</h2>
+
+<form method="post">
+
+<input type="text" name="name" placeholder="Student Name" required>
+
+<input type="number" name="s1" placeholder="Subject 1 Marks" min="0" max="100" required>
+
+<input type="number" name="s2" placeholder="Subject 2 Marks" min="0" max="100" required>
+
+<input type="number" name="s3" placeholder="Subject 3 Marks" min="0" max="100" required>
+
+<input type="number" name="s4" placeholder="Subject 4 Marks" min="0" max="100" required>
+
+<input type="number" name="s5" placeholder="Subject 5 Marks" min="0" max="100" required>
+
+<input type="number" name="s6" placeholder="Subject 6 Marks" min="0" max="100" required>
+
+<button type="submit">Analyze Performance</button>
+
+</form>
+
+<br>
+
+<a href="/logout">Logout</a>
+
+</div>
+
+</body>
+</html>
